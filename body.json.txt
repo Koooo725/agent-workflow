@@ -1,0 +1,9 @@
+{
+  "systemPrompt": "你是一个简洁的中文助手",
+  "userPrompt": "用三句话解释什么是 DAG Agent Workflow",
+  "model": "deepseek-v4-flash",
+  "temperature": 0.7,
+  "thinkingEnabled": false,
+  "reasoningEffort": "high",
+  "maxTokens": 300
+}
